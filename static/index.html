@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GateCheck · Receiving desk</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div><span class="brand"><b aria-hidden="true">▣</b> GateCheck</span><span class="tag">RECEIVING DESK</span></div><div class="local">● LOCAL OCR · NO CLOUD UPLOAD</div></header>
+<main><div class="intro"><p class="eyebrow">FIELD TOOL 01 / DELIVERY VERIFICATION</p><h1>Check the label.<br><span>Then sign.</span></h1><p>Compare a photo of a delivery label with the purchase order before accepting the shipment.</p></div>
+<div class="workspace">
+<section aria-labelledby="sourceTitle"><div class="panel-head"><p class="eyebrow">01 / EVIDENCE</p><h2 id="sourceTitle">Delivery label</h2></div><div class="panel-body">
+<div class="samples" aria-label="Fictional examples"><button type="button" data-example="match">Match</button><button type="button" class="selected" data-example="short">Short count</button><button type="button" data-example="wrong">Wrong item</button><button type="button" data-example="ambiguous">Conflicting quantity</button></div>
+<div class="preview"><img id="photoPreview" src="/samples/short.png" alt="Fictional delivery label for the short-count example"></div>
+<label class="upload" for="photo">Take or upload a photo <span>PNG/JPEG · max 5 MB</span></label><input id="photo" type="file" accept="image/png,image/jpeg" capture="environment">
+<details><summary>Enter a manual transcription instead</summary><label for="transcription">Use separate PO:, ITEM:, QTY: and BAY: lines.</label><textarea id="transcription" rows="5" placeholder="PO: GC-1042"></textarea><button id="manual" type="button">Use manual text</button></details>
+</div></section>
+<section aria-labelledby="orderTitle"><div class="panel-head"><p class="eyebrow">02 / REFERENCE</p><h2 id="orderTitle">Purchase-order line</h2></div><div class="panel-body">
+<form id="form"><div class="fields">
+<label>PO number<input id="po" value="GC-1042" required maxlength="40"></label><label>Line number<input id="line" type="number" min="1" max="999999" value="3" required></label>
+<label>Item or model code<input id="item" value="HX-480A" required maxlength="40"></label><label>Expected quantity<input id="quantity" type="number" min="1" max="999999" value="12" required></label>
+<label>Receiving bay<input id="location" value="B-04" required maxlength="40"></label></div>
+<p class="hint">Fictional order loaded. Edit any field to try another PO line.</p><button class="primary" id="run" type="submit">Check delivery <span aria-hidden="true">↗</span></button></form>
+<p id="status" role="status" aria-live="polite"></p>
+</div></section>
+<section class="results" aria-labelledby="resultTitle"><div class="panel-head"><p class="eyebrow">03 / DECISION</p><h2 id="resultTitle">Receiving recommendation</h2></div><div class="panel-body" id="result"><p class="hint">Run a check to see the recommendation and its source evidence.</p></div></section>
+</div><footer>GateCheck prototype · Fictional sample data · No automated sign-off</footer></main><script src="/app.js"></script></body></html>

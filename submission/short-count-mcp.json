@@ -1,0 +1,97 @@
+{
+  "decision": "HOLD",
+  "next_action": "Recount before signing: the label declares fewer units than this PO line.",
+  "source": "photo OCR",
+  "po_reference": "GC-1042 / line 3",
+  "checks": [
+    {
+      "field": "po",
+      "expected": "GC-1042",
+      "observed": "GC-1042",
+      "status": "match",
+      "evidence": [
+        {
+          "value": "GC-1042",
+          "line": 2,
+          "text": "PO: GC-1042",
+          "confidence": 92,
+          "photo_box_px": [
+            69,
+            165,
+            277,
+            32
+          ]
+        }
+      ],
+      "confidence": 92
+    },
+    {
+      "field": "item",
+      "expected": "HX-480A",
+      "observed": "HX-480A",
+      "status": "match",
+      "evidence": [
+        {
+          "value": "HX-480A",
+          "line": 3,
+          "text": "ITEM: HX-480A",
+          "confidence": 91,
+          "photo_box_px": [
+            69,
+            234,
+            332,
+            32
+          ]
+        }
+      ],
+      "confidence": 91
+    },
+    {
+      "field": "quantity",
+      "expected": 12,
+      "observed": 9,
+      "status": "mismatch",
+      "evidence": [
+        {
+          "value": 9,
+          "line": 4,
+          "text": "QTY: 9",
+          "confidence": 96,
+          "photo_box_px": [
+            67,
+            303,
+            150,
+            38
+          ]
+        }
+      ],
+      "confidence": 96
+    },
+    {
+      "field": "location",
+      "expected": "B-04",
+      "observed": "B-04",
+      "status": "match",
+      "evidence": [
+        {
+          "value": "B-04",
+          "line": 5,
+          "text": "BAY: B-04",
+          "confidence": 93,
+          "photo_box_px": [
+            68,
+            372,
+            228,
+            32
+          ]
+        }
+      ],
+      "confidence": 93
+    }
+  ],
+  "decision_confidence": 91,
+  "confidence_note": "Lowest OCR word score (0\u2013100), not a calibrated probability; null means unscored or uncertain.",
+  "runtime_ms": 123,
+  "external_model_cost_usd": 0,
+  "engine": "Tesseract OCR (English, local)"
+}
